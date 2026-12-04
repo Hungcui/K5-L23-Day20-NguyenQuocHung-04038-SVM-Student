@@ -28,6 +28,14 @@
 | `ntha291` (`ha`) | Overlap: `clip_086`<br/>Pre-label & Riêng: `clip_089`, `clip_289` | `prelabel/N36_clip_289_model.xml`, `prelabel/N36_clip_289_review.xml`<br/>`cvat_export/v0/N36_clip_086_ha.xml`<br/>`cvat_export/v1/N36_clip_086_ha.xml`<br/>`cvat_export/v1/N36_clip_089_ha.xml`, `cvat_export/v1/N36_clip_289_ha.xml` |
 | `nuibachcode` (`bach`) | Overlap: `clip_086`<br/>Riêng: `clip_406`, `clip_421` | `cvat_export/v0/N36_clip_086_bach.xml`<br/>`cvat_export/v1/N36_clip_086_bach.xml`<br/>`cvat_export/v1/N36_clip_406_bach.xml`, `cvat_export/v1/N36_clip_421_bach.xml` |
 
+### Nguồn clip chuẩn, Pre-label & Luồng làm việc nhóm
+- `Hungcui` (Data lead) đã cắt đủ **7 clip chuẩn** (`50 frame`, `5 fps`, `1280×720`, tắt âm thanh, đã làm mờ mặt & biển số) và tạo sẵn file pre-label `submission/prelabel/N36_clip_289_model.xml` (5 track `traffic_light`, `yolov8s` + ByteTrack).
+- **Cả nhóm không tự cắt video**: tải đúng 1 bộ 7 clip `.mp4` từ Google Drive của nhóm (thư mục `Day20_N36_Clips/`) và đọc `submission/guideline_v0.pdf` trước khi gán.
+- **Thứ tự làm việc:**
+  1. **Task 1 (cả nhóm):** Đọc `submission/guideline_v0.pdf` (4 lớp: `lane`, `road_curb`, `traffic_light`, `traffic_sign`), soi thử 3 frame trên CVAT và gửi ca chưa rõ cho `Hungcui` ghi vào `submission/edge_cases.csv`.
+  2. **Task 2 (`ntha291`):** Tạo task `clip_289`, nạp `N36_clip_289_model.xml` vào CVAT, review tối đa 10 track đầu (giữ/sửa/xóa + thêm track sót), xuất `submission/prelabel/N36_clip_289_review.xml`.
+  3. **Task 3 (`quang`, `ha`, `bach`):** Gán độc lập `clip_086.mp4` trước (không trao đổi), xuất vào `submission/cvat_export/v0/` rồi mới gán 6 clip riêng.
+
 ### Quy ước bắt buộc trên CVAT
 - Nạp bộ nhãn Road v2.0 từ `cvat/labels.json`; dùng **Track mode** đủ 50 frame; **không gán xe và người**.
 - 3 annotator gán `clip_086` **độc lập**, không trao đổi trước Task 5; giữ nguyên đúng bí danh (`quang`, `ha`, `bach`) giữa `v0/` và `v1/`.
