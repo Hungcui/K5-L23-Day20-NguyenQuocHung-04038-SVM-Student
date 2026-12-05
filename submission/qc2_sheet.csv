@@ -1,65 +1,65 @@
 label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
-L-01,clip_086,0,0,traffic_sign,QCV-24,chính,R-TRK-01,no,"[quang] Track chi co 1 frame (f0), khong dung Track mode"
-L-02,clip_086,0,1,drivable,QC1-02,chính,R-SCOPE-01,no,[quang] Nhan drivable ngoai 4 lop guideline v0
-L-03,clip_086,0,2,lane,QCV-24,chính,R-TRK-01,no,"[quang] Track chi co 1 frame (f0), tach ID theo tung frame"
-L-04,clip_086,0,3,lane,QCV-24,chính,R-TRK-01,no,"[quang] Track chi co 1 frame (f0), tach ID theo tung frame"
-L-05,clip_086,0,4,road_curb,QCV-24,chính,R-TRK-01,no,"[quang] Track chi co 1 frame (f0), tach ID theo tung frame"
-L-06,clip_086,49,218,traffic_sign,QCV-21,chính,R-TRK-01,no,[quang] Tach ID moi tai f49 cho cung bien bao
-L-07,clip_086,49,219,drivable,QC1-02,chính,R-SCOPE-01,no,[quang] Nhan drivable ngoai 4 lop guideline v0
-L-08,clip_086,49,220,lane,QCV-21,chính,R-TRK-01,no,[quang] Tach ID moi tai f49 cho cung vach lan
-L-09,clip_086,49,221,road_curb,QCV-21,chính,R-TRK-01,no,[quang] Tach ID moi tai f49 cho cung mep le
-L-10,clip_086,48,217,road_curb,QCV-21,chính,R-TRK-01,no,[quang] Tach ID moi tai f48 cho cung mep le
-L-11,clip_002,0,0,traffic_sign,QCV-24,chính,R-TRK-01,no,[quang] Track chi co 1 frame (f0)
-L-12,clip_002,0,1,traffic_light,QCV-24,chính,R-TRK-01,no,[quang] Track chi co 1 frame (f0)
-L-13,clip_002,0,5,drivable,QC1-02,chính,R-SCOPE-01,no,[quang] Nhan drivable ngoai 4 lop guideline v0
-L-14,clip_002,18,113,lane,QCV-21,chính,R-TRK-01,no,[quang] Tach ID theo tung frame tai f18
-L-15,clip_002,21,137,stop_line,QC1-02,chính,R-SCOPE-01,no,[quang] Nhan stop_line ngoai 4 lop guideline v0
-L-16,clip_002,29,202,crosswalk,QC1-02,chính,R-SCOPE-01,no,[quang] Nhan crosswalk ngoai 4 lop guideline v0
-L-17,clip_002,33,233,road_curb,QCV-21,chính,R-TRK-01,no,[quang] Tach ID theo tung frame tai f33
-L-18,clip_002,49,319,traffic_sign,QCV-21,chính,R-TRK-01,no,[quang] Tach ID moi tai f49
-L-19,clip_002,49,320,traffic_light,QCV-21,chính,R-TRK-01,no,[quang] Tach ID moi tai f49
-L-20,clip_002,49,322,drivable,QC1-02,chính,R-SCOPE-01,no,[quang] Nhan drivable ngoai 4 lop guideline v0
-L-21,clip_004,0,0,traffic_sign,QCV-24,chính,R-TRK-01,no,[quang] Track chi co 1 frame (f0)
-L-22,clip_004,0,1,road_curb,QCV-24,chính,R-TRK-01,no,[quang] Track chi co 1 frame (f0)
-L-23,clip_004,0,3,lane,QCV-24,chính,R-TRK-01,no,[quang] Track chi co 1 frame (f0)
-L-24,clip_004,0,4,lane,QCV-24,chính,R-TRK-01,no,[quang] Track chi co 1 frame (f0)
-L-25,clip_004,48,245,drivable,QC1-02,chính,R-SCOPE-01,no,[quang] Nhan drivable ngoai 4 lop guideline v0
-L-26,clip_004,49,246,road_curb,QCV-21,chính,R-TRK-01,no,[quang] Tach ID moi tai f49
-L-27,clip_004,49,247,road_curb,QCV-21,chính,R-TRK-01,no,[quang] Tach ID moi tai f49
-L-28,clip_004,49,248,lane,QCV-21,chính,R-TRK-01,no,[quang] Tach ID moi tai f49
-L-29,clip_004,49,249,drivable,QC1-02,chính,R-SCOPE-01,no,[quang] Nhan drivable ngoai 4 lop guideline v0
-L-30,clip_004,1,6,traffic_sign,QCV-21,chính,R-TRK-01,no,[quang] Tach ID moi tai f1
-L-31,clip_086,10,0,lane,,,,no,[ha] Dat: track lane giu ID on dinh
-L-32,clip_086,25,0,lane,,,,no,[ha] Dat: track lane giu ID on dinh
-L-33,clip_086,10,1,traffic_sign,,,,no,[ha] Dat: bien bao gan dung Track mode
-L-34,clip_086,25,3,traffic_sign,,,,no,[ha] Dat: bien bao gan dung Track mode
-L-35,clip_086,40,4,lane,,,,no,[ha] Dat: track lane doan cuoi
-L-36,clip_086,15,5,lane,,,,no,[ha] Dat: track lane doan dau
-L-37,clip_086,45,2,traffic_sign,QCV-21,chính,R-TRK-01,no,"[ha] Hop nhay 31 px (IoU < 0.1) f44->f45, gop 2 vat the"
-L-38,clip_086,46,2,traffic_sign,QCV-21,chính,R-TRK-01,no,[ha] Hop nhay 37 px (IoU < 0.1) f45->f46
-L-39,clip_086,47,2,traffic_sign,QCV-21,chính,R-TRK-01,no,[ha] Hop nhay 41 px (IoU < 0.1) f46->f47
-L-40,clip_086,48,2,traffic_sign,QCV-21,chính,R-TRK-01,no,[ha] Hop nhay 48 px (IoU < 0.1) f47->f48
-L-41,clip_089,2,0,lane,,,,no,[ha] Dat: track lane dau clip
-L-42,clip_089,5,3,lane,,,,no,[ha] Dat: track lane on dinh
-L-43,clip_089,10,1,traffic_sign,,,,no,[ha] Dat: bien bao giua doan
-L-44,clip_089,15,2,traffic_sign,,,,no,[ha] Dat: bien bao giua doan
-L-45,clip_089,7,0,lane,QCV-23,nhẹ,R-TRK-01,no,[ha] Polyline nhay > 10 px tu f6->f7
-L-46,clip_089,8,0,lane,QCV-23,nhẹ,R-TRK-01,no,[ha] Polyline nhay > 10 px tu f7->f8
-L-47,clip_089,19,1,traffic_sign,QCV-21,chính,R-TRK-01,no,[ha] Hop nhay 46 px (IoU < 0.1) f18->f19
-L-48,clip_089,21,2,traffic_sign,QCV-21,chính,R-TRK-01,no,[ha] Hop nhay 65 px (IoU < 0.1) f20->f21
-L-49,clip_289,5,4,traffic_light,,,,no,[ha] Dat: den giao thong on dinh
-L-50,clip_289,20,5,traffic_light,,,,no,[ha] Dat: den giao thong on dinh
-L-51,clip_289,30,8,traffic_sign,,,,no,[ha] Dat: bien bao on dinh
-L-52,clip_289,35,11,lane,,,,no,[ha] Dat: vach lan on dinh
-L-53,clip_289,49,0,traffic_light,QCV-22,chính,R-LIGHT-01,no,[ha] Nhap nhay thuoc tinh color tai f49 (< 3 frame)
-L-54,clip_289,49,1,traffic_light,QCV-22,chính,R-LIGHT-01,no,[ha] Nhap nhay thuoc tinh color tai f49 (< 3 frame)
-L-55,clip_289,49,2,traffic_light,QCV-22,chính,R-LIGHT-01,no,[ha] Nhap nhay thuoc tinh color tai f49 (< 3 frame)
-L-56,clip_289,49,3,traffic_light,QCV-22,chính,R-LIGHT-01,no,[ha] Nhap nhay thuoc tinh color tai f49 (< 3 frame)
-L-57,clip_289,10,1,traffic_light,,,,no,[prelabel Hungcui] Dat: track #1 du 47 frame lien tuc
-L-58,clip_289,20,1,traffic_light,,,,no,[prelabel Hungcui] Dat: track #1 khong dut quang
-L-59,clip_289,19,2,traffic_light,QCV-22,chính,R-LIGHT-01,no,[prelabel Hungcui] Nhap nhay color tai f19 (< 3 frame)
-L-60,clip_289,26,0,traffic_light,QCV-24,chính,R-TRK-02,no,[prelabel Hungcui] Track vang f27-f28 khong bat occluded
-L-61,clip_289,29,0,traffic_light,QCV-24,chính,R-TRK-02,no,[prelabel Hungcui] Track vang f30 khong bat occluded
-L-62,clip_289,27,3,traffic_light,QCV-24,chính,R-TRK-02,no,[prelabel Hungcui] Track vang f28-f29 khong bat occluded
-L-63,clip_289,39,3,traffic_light,QCV-24,chính,R-TRK-02,no,[prelabel Hungcui] Track vang f40-f44 khong bat occluded
-L-64,clip_289,43,4,traffic_light,QCV-24,chính,R-TRK-02,no,[prelabel Hungcui] Track vang f44-f46 khong bat occluded
+L-01,clip_086,0,0,lane,,,,yes,[team-gold] L1 vang; kieu solid/dashed cho CR-N36-04
+L-02,clip_086,25,0,lane,,,,yes,[team-gold] L1 vang giua clip; cho duyet CR-N36-04
+L-03,clip_086,49,0,lane,,,,no,[team-gold] L1 bam mep vach ro cuoi clip
+L-04,clip_086,18,1,lane,,,,no,[team-gold] R1 trang dashed
+L-05,clip_086,0,2,road_curb,,,,no,[team-gold] mep via he phai f0
+L-06,clip_086,49,2,road_curb,,,,no,[team-gold] mep via he phai f49
+L-07,clip_086,20,3,traffic_sign,,,,no,[team-gold] bien chi dan information
+L-08,clip_086,48,4,traffic_sign,,,,no,[team-gold] check_tracks goi y QCV-21 nhung xac nhan bien that troi nhanh sat mep phai
+L-09,clip_086,25,5,traffic_sign,,,,no,[team-gold] bien cam prohibitory
+L-10,clip_086,49,5,traffic_sign,,,,no,[team-gold] bien cam cuoi clip
+L-11,clip_002,0,0,traffic_sign,,,,no,[quang] bien bao f0
+L-12,clip_002,25,1,traffic_light,,,,no,[quang] den giao thong #1
+L-13,clip_002,49,2,traffic_light,,,,no,[quang] den giao thong #2
+L-14,clip_002,11,3,traffic_light,,,,no,[quang] den giao thong #3
+L-15,clip_002,19,4,traffic_light,,,,no,[quang] den giao thong #4
+L-16,clip_002,25,5,drivable,QC1-01,chính,R-TRK-04,no,[quang] gan thua lop drivable ngoai 4 lop guideline v0
+L-17,clip_002,24,6,lane,,,,no,[quang] vach lan #6
+L-18,clip_002,28,8,stop_line,QC1-01,chính,R-TRK-04,no,[quang] gan thua lop stop_line ngoai 4 lop (QCV-23 nhay 14.7 px)
+L-19,clip_002,37,10,road_curb,,,,no,[quang] mep via he #10
+L-20,clip_004,0,0,traffic_sign,,,,no,[quang] bien bao #0 f0 dat
+L-21,clip_004,9,0,traffic_sign,QCV-21,chính,R-TRK-01,no,[quang] hop nhay 30 px f8->f9 (IoU < 0.1)
+L-22,clip_004,12,0,traffic_sign,QCV-21,chính,R-TRK-01,no,[quang] hop nhay 70 px f11->f12
+L-23,clip_004,25,1,road_curb,,,,no,[quang] mep le trai #1
+L-24,clip_004,49,2,road_curb,,,,no,[quang] mep le phai #2
+L-25,clip_004,18,3,lane,,,,no,[quang] vach lan #3
+L-26,clip_004,2,4,lane,QCV-23,nhẹ,R-TRK-01,no,[quang] polyline nhay 11.4 px f1->f2
+L-27,clip_004,49,4,lane,,,,no,[quang] vach lan #4 cuoi clip
+L-28,clip_004,25,5,drivable,QC1-01,chính,R-TRK-04,no,[quang] gan thua lop drivable ngoai 4 lop guideline
+L-29,clip_089,0,0,lane,,,,no,[ha] vach lan #0 f0
+L-30,clip_089,8,0,lane,QCV-23,nhẹ,R-TRK-01,no,[ha] polyline nhay khong do duoc f7->f8
+L-31,clip_089,0,1,traffic_sign,,,,no,[ha] bien bao #1 f0
+L-32,clip_089,19,1,traffic_sign,QCV-21,chính,R-TRK-01,no,[ha] hop nhay 46 px f18->f19
+L-33,clip_089,22,1,traffic_sign,QCV-21,chính,R-TRK-01,no,[ha] hop nhay 89 px f21->f22
+L-34,clip_089,11,2,traffic_sign,,,,no,[ha] bien bao #2 f11
+L-35,clip_089,22,2,traffic_sign,QCV-21,chính,R-TRK-01,no,[ha] hop nhay 89 px f21->f22
+L-36,clip_089,0,3,lane,QCV-24,chính,R-TRK-03,no,[ha] bat occluded ca 31/31 frame f0..f30
+L-37,clip_089,30,3,lane,,,,no,[ha] kiem diem cuoi track #3
+L-38,clip_289,0,0,traffic_light,,,,no,[ha] den #0 dau clip
+L-39,clip_289,49,0,traffic_light,QCV-22,chính,R-LIGHT-01,no,[ha] den #0 doi unknown->red 1 frame cuoi f49
+L-40,clip_289,49,1,traffic_light,QCV-22,chính,R-LIGHT-01,no,[ha] den #1 doi unknown->red 1 frame cuoi f49
+L-41,clip_289,25,4,traffic_light,,,,no,[ha] den #4 red giua clip
+L-42,clip_289,25,5,traffic_light,,,,no,[ha] den #5 green giua clip
+L-43,clip_289,0,8,traffic_sign,,,,no,[ha] bien #8 f0
+L-44,clip_289,25,9,traffic_sign,,,,no,[ha] bien #9 f25
+L-45,clip_289,49,10,traffic_sign,,,,no,[ha] bien #10 f49
+L-46,clip_289,25,11,lane,,,,no,[ha] vach lan #11
+L-47,clip_406,0,0,road_curb,,,,no,[hung] mep le trai f0
+L-48,clip_406,25,0,road_curb,,,,no,[hung] mep le trai f25
+L-49,clip_406,49,0,road_curb,,,,no,[hung] mep le trai f49
+L-50,clip_406,0,1,road_curb,,,,no,[hung] mep le phai f0
+L-51,clip_406,21,1,road_curb,QCV-23,nhẹ,R-TRK-01,no,[hung] polyline nhay 12.6 px f20->f21
+L-52,clip_406,49,1,road_curb,,,,no,[hung] mep le phai f49
+L-53,clip_406,21,2,lane,,,,no,[hung] vach giua #2 bat dau hien ro f21
+L-54,clip_406,35,2,lane,,,,no,[hung] vach giua #2 f35
+L-55,clip_406,49,2,lane,,,,no,[hung] vach giua #2 f49
+L-56,clip_421,0,0,traffic_sign,,,,no,[hung] bien chi dan cau vuot #0 f0
+L-57,clip_421,49,1,traffic_sign,,,,no,[hung] bien chi dan cau vuot #1 f49
+L-58,clip_421,25,2,traffic_sign,,,,no,[hung] bien chi dan cau vuot #2 f25
+L-59,clip_421,25,4,traffic_sign,,,,no,[hung] bien tam giac vang warning #4
+L-60,clip_421,0,6,lane,,,,no,[hung] vach ke duong L1 #6 f0
+L-61,clip_421,25,6,lane,,,,no,[hung] vach ke duong L1 #6 f25
+L-62,clip_421,49,6,lane,,,,no,[hung] vach ke duong L1 #6 f49
+L-63,clip_421,49,8,traffic_sign,,,,no,[hung] bien hieu lenh mandatory #8 f49
+L-64,clip_421,25,9,road_curb,,,,no,[hung] bo via he trai #9 f25
