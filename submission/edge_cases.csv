@@ -1,1 +1,6 @@
 ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC-01,clip_086,f0-f49,Khac biet pham vi lop va thuoc tinh tren overlap clip,quang gan them drivable/road_curb; ha chi gan lane/traffic_sign,B,R-TRK-04,CR-N36-01,chờ duyệt
+EC-02,clip_086,f44-f48,#2 traffic_sign hop nhay 31-48 px (IoU < 0.1) khi xe tien gan hoac gop 2 bien (QCV-21),giu 1 track_id hay tach track khi nhay qua 30 px,B,R-TRK-01,CR-N36-02,chờ duyệt
+EC-03,clip_289,f48-f49,Den #0-#3 doi mau tu unknown sang red dung tai frame cuoi f49 (< 3 frame) nen bi QCV-22 danh dau,doi sang red tai f49 hay giu unknown cho den cuoi clip,B,R-LIGHT-01,CR-N36-03,chờ duyệt
+EC-04,clip_089,f0-f30,#3 lane bat occluded lien tuc 31/31 frame (vuot nguong 10 frame),giu track occluded suot clip hay ket thuc/bo track khi bi che > 10 frame,A,R-TRK-03,,đã phân loại
+EC-05,clip_002,f0-f49,"Annotator gan thua 3 lop ngoai pham vi 4 lop trong guideline (drivable 50f, stop_line 15f, crosswalk 16f)",xoa cac lop ngoai pham vi de giu dong nhat 4 lop,A,R-TRK-04,,đã phân loại
