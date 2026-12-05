@@ -1,6 +1,8 @@
 ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
-EC-01,clip_086,f0-f49,Khac biet pham vi lop va thuoc tinh tren overlap clip,quang gan them drivable/road_curb; ha chi gan lane/traffic_sign,B,R-TRK-04,CR-N36-01,chờ duyệt
-EC-02,clip_086,f44-f48,#2 traffic_sign hop nhay 31-48 px (IoU < 0.1) khi xe tien gan hoac gop 2 bien (QCV-21),giu 1 track_id hay tach track khi nhay qua 30 px,B,R-TRK-01,CR-N36-02,chờ duyệt
-EC-03,clip_289,f48-f49,Den #0-#3 doi mau tu unknown sang red dung tai frame cuoi f49 (< 3 frame) nen bi QCV-22 danh dau,doi sang red tai f49 hay giu unknown cho den cuoi clip,B,R-LIGHT-01,CR-N36-03,chờ duyệt
-EC-04,clip_089,f0-f30,#3 lane bat occluded lien tuc 31/31 frame (vuot nguong 10 frame),giu track occluded suot clip hay ket thuc/bo track khi bi che > 10 frame,A,R-TRK-03,,đã phân loại
-EC-05,clip_002,f0-f49,"Annotator gan thua 3 lop ngoai pham vi 4 lop trong guideline (drivable 50f, stop_line 15f, crosswalk 16f)",xoa cac lop ngoai pham vi de giu dong nhat 4 lop,A,R-TRK-04,,đã phân loại
+EC-01,clip_086,f0-f49,"Bất đồng phạm vi lớp v0: quang gán thêm drivable (50f) và road_curb (50f); ha chỉ gán lane và traffic_sign (F1 drivable=0.00, road_curb=0.00)",Loại bỏ lớp ngoài 4 lớp (drivable) và thống nhất bắt buộc gán đủ road_curb,B,R-TRK-04,CR-N36-01,chờ duyệt
+EC-02,clip_086,f44-f48,#2 traffic_sign (ha) hộp nhảy 31-48 px (IoU < 0.1) khi xe tiến gần hoặc gộp 2 biển (QCV-21); F1 traffic_sign v0 chỉ đạt 0.29,Giữ 1 track_id hay tách track khi hộp nhảy > 20 px,B,R-TRK-01,CR-N36-02,chờ duyệt
+EC-03,clip_289,f48-f49,Đèn #0-#3 đổi màu từ unknown sang red đúng frame cuối f49 (< 3 frame) nên bị QCV-22 đánh dấu,Đổi sang red tại f49 hay giữ unknown đến hết clip,B,R-LIGHT-01,CR-N36-03,chờ duyệt
+EC-04,clip_089,f0-f30,#3 lane (ha) bật occluded liên tục 31/31 frame (vượt ngưỡng 10 frame),Giữ track occluded suốt clip hay kết thúc track khi bị che > 10 frame,A,R-TRK-03,,đã phân loại
+EC-05,clip_002,f0-f49,"Annotator gán thừa 3 lớp ngoài phạm vi 4 lớp trong guideline (drivable 50f, stop_line 15f, crosswalk 16f)",Xóa các lớp ngoài phạm vi để giữ đồng nhất 4 lớp,A,R-TRK-04,,đã phân loại
+EC-06,clip_086,f0-f49,"Bất đồng thuộc tính lane.style trên vạch vàng L1 ban đêm: quang gán solid (50f), ha gán dashed (65f) (kappa=0.00, alpha=-0.521)",Gán L1 vàng là solid hay dashed khi vạch mờ/đứt đoạn ban đêm,B,R-LANE-01,CR-N36-04,chờ duyệt
+EC-07,clip_086,f0-f49,"quang dùng Shape mode (mỗi frame 1 track riêng, tổng 222 track) khiến ID switch v0 vọt lên 96.00/100 track-frame và 556 ứng viên QCV-21","Chuyển sang Track mode nối liền ID ở v1 cho cả clip_086, clip_002, clip_004",A,R-TRK-01,,đã phân loại
